@@ -1,0 +1,34 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.isacoff.pearclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinClientConnection"
+  ],
+  "client": [
+    "MixinClientPlayerEntity",
+    "MixinLightmapTextureManager",
+    "MixinClientPlayNetworkHandler",
+    "MixinInGameHud",
+    "MixinKeyboard",
+    "ChatScreenMixin",
+    "MixinMinecraftClient",
+    "SplashOverlayMixin",
+    "TitleScreenMixin",
+    "MixinMouse",
+    "MixinRenderTickCounter",
+    "MixinWorldRenderer",
+    "MixinParticleManager",
+    "MixinGameRenderer",
+    "MixinFogRenderer",
+    "MixinBossBarHud",
+    "MixinItemRenderer",
+
+    "accessor.AccessorPlayerInventory"
+
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

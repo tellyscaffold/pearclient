@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "pear",
+  "version": "${version}",
+  "name": "Pear",
+  "description": "Private 1.21.10 Utility Client PearClient.",
+  "authors": [
+    "isacoff",
+    "klaroch",
+    "tato",
+    "uidinfinity",
+    "master7720"
+  ],
+  "icon": "assets/pear/icon.png",
+  "environment": "client",
+  "accessWidener": "pear.accesswidener",
+  "entrypoints": {
+    "client": [
+      "me.isacoff.pearclient.Pear"
+    ]
+  },
+  "mixins": [
+    "pear.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

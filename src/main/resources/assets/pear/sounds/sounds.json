@@ -1,0 +1,12 @@
+{
+  "hit": { "sounds": ["hit"] },
+  "enable": { "sounds": ["enable"] },
+  "open": { "sounds": ["open"] },
+  "primordial": { "sounds": ["primordial"] },
+  "skeet": { "sounds": ["skeet"] },
+  "nl": { "sounds": ["nl"] },
+  "firstopen": { "sounds": ["firstopen"] },
+  "brutality": { "sounds": ["brutality"] },
+  "disable": { "sounds": ["disable"] },
+  "allah": { "sounds": ["allah"] }
+}
